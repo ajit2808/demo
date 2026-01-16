@@ -1,0 +1,91 @@
+{
+  "service": "PowerBI_AI_Agent",
+  "runtime": "edge",
+  "allowed_methods": ["POST"],
+  "defaults": {
+    "model": "claude-3-5-sonnet-20240620",
+    "temperature": 0.2,
+    "max_tokens": 1024,
+    "dataset_char_limit": 12000
+  },
+  "input_schema": {
+    "apiKey": {
+      "type": "string",
+      "required": true,
+      "error": "Claude API key missing"
+    },
+    "question": {
+      "type": "string",
+      "required": true,
+      "error": "Question is required"
+    },
+    "dataset": {
+      "type": ["object", "array", "string"],
+      "required": false,
+      "fallback": "No dataset provided"
+    },
+    "model": {
+      "type": "string",
+      "required": false
+    },
+    "temperature": {
+      "type": "number",
+      "required": false
+    }
+  },
+  "system_prompt": "You are a Power BI AI Agent. Answer ONLY using the provided dataset. If the answer cannot be derived from the dataset, say so clearly.",
+  "anthropic_api": {
+    "endpoint": "https://api.anthropic.com/v1/messages",
+    "method": "POST",
+    "headers": {
+      "Content-Type": "application/json",
+      "anthropic-version": "2023-06-01",
+      "x-api-key": "{{apiKey}}"
+    },
+    "payload_template": {
+      "model": "{{model}}",
+      "max_tokens": "{{max_tokens}}",
+      "temperature": "{{temperature}}",
+      "system": "{{system_prompt}}",
+      "messages": [
+        {
+          "role": "user",
+          "content": "Dataset:\n{{dataset_truncated}}\n\nUser Question:\n{{question}}"
+        }
+      ]
+    }
+  },
+  "dataset_handling": {
+    "stringify": true,
+    "truncate_after_chars": 12000
+  },
+  "response_mapping": {
+    "answer_path": "content[0].text",
+    "fallback": "No response returned from Claude."
+  },
+  "responses": {
+    "success": {
+      "status": 200,
+      "body": {
+        "answer": "{{answer}}"
+      },
+      "headers": {
+        "Content-Type": "application/json",
+        "Access-Control-Allow-Origin": "*"
+      }
+    },
+    "errors": {
+      "method_not_allowed": {
+        "status": 405,
+        "message": "Method not allowed"
+      },
+      "validation_error": {
+        "status": 400
+      },
+      "internal_error": {
+        "status": 500,
+        "message": "Internal error"
+      }
+    }
+  }
+}
