@@ -1,0 +1,42 @@
+ProductID,ProductName,Category,SubCategory,Brand,UnitPrice
+PROD001,Fabindia Smartphone,Electronics,Smartphone,Fabindia,55821
+PROD002,Nike Laptop,Electronics,Laptop,Nike,33479
+PROD003,Adidas Tablet,Electronics,Tablet,Adidas,30183
+PROD004,Amul Smartwatch,Electronics,Smartwatch,Amul,34162
+PROD005,ITC Bluetooth Speaker,Electronics,Bluetooth Speaker,ITC,74759
+PROD006,ITC Headphones,Electronics,Headphones,ITC,57433
+PROD007,Fabindia Power Bank,Electronics,Power Bank,Fabindia,35472
+PROD008,Tata Television,Electronics,Television,Tata,32858
+PROD009,Philips Camera,Electronics,Camera,Philips,45520
+PROD010,Whirlpool Printer,Electronics,Printer,Whirlpool,51705
+PROD011,Adidas Refrigerator,Home Appliances,Refrigerator,Adidas,24684
+PROD012,Godrej Washing Machine,Home Appliances,Washing Machine,Godrej,28524
+PROD013,Nike Microwave Oven,Home Appliances,Microwave Oven,Nike,3386
+PROD014,Amul Air Conditioner,Home Appliances,Air Conditioner,Amul,55420
+PROD015,Philips Ceiling Fan,Home Appliances,Ceiling Fan,Philips,34827
+PROD016,Nike Mixer Grinder,Home Appliances,Mixer Grinder,Nike,58083
+PROD017,Nike Water Purifier,Home Appliances,Water Purifier,Nike,39987
+PROD018,Adidas Vacuum Cleaner,Home Appliances,Vacuum Cleaner,Adidas,59809
+PROD019,Nike Office Chair,Furniture,Office Chair,Nike,16399
+PROD020,Philips Study Table,Furniture,Study Table,Philips,4183
+PROD021,LG Sofa Set,Furniture,Sofa Set,LG,22803
+PROD022,Whirlpool Bookshelf,Furniture,Bookshelf,Whirlpool,2167
+PROD023,Boat Dining Table,Furniture,Dining Table,Boat,5248
+PROD024,Philips Wardrobe,Furniture,Wardrobe,Philips,21353
+PROD025,HP Men's T-Shirt,Apparel,Men's T-Shirt,HP,1677
+PROD026,Godrej Women's Kurti,Apparel,Women's Kurti,Godrej,2969
+PROD027,HP Jeans,Apparel,Jeans,HP,568
+PROD028,Adidas Saree,Apparel,Saree,Adidas,3052
+PROD029,Adidas Jacket,Apparel,Jacket,Adidas,1883
+PROD030,Boat Sports Shoes,Apparel,Sports Shoes,Boat,3064
+PROD031,Amul Basmati Rice 5kg,Grocery,Basmati Rice 5kg,Amul,599
+PROD032,Whirlpool Wheat Flour 10kg,Grocery,Wheat Flour 10kg,Whirlpool,1001
+PROD033,Nilkamal Cooking Oil 1L,Grocery,Cooking Oil 1L,Nilkamal,715
+PROD034,Tata Tea 500g,Grocery,Tea 500g,Tata,622
+PROD035,Philips Sugar 1kg,Grocery,Sugar 1kg,Philips,225
+PROD036,Adidas Pulses 1kg,Grocery,Pulses 1kg,Adidas,1025
+PROD037,Tata Notebook Pack,Stationery,Notebook Pack,Tata,503
+PROD038,Nike Pen Set,Stationery,Pen Set,Nike,1019
+PROD039,Amul Backpack,Stationery,Backpack,Amul,727
+PROD040,Lenovo Geometry Box,Stationery,Geometry Box,Lenovo,297
+PROD041,Godrej Printer Paper Ream,Stationery,Printer Paper Ream,Godrej,442

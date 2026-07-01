@@ -1,0 +1,91 @@
+CustomerID,CustomerName,City,State,Segment,Email,Phone,JoinDate
+CUST0001,Ishaan Sharma,Hyderabad,Telangana,Corporate,ishaan.sharma1@example.com,9339670711,2019-07-26
+CUST0002,Krishna Mishra,Nagpur,Maharashtra,Wholesale,krishna.mishra2@example.com,9553035110,2018-05-11
+CUST0003,Vivaan Gupta,Chennai,Tamil Nadu,Corporate,vivaan.gupta3@example.com,9642621108,2024-10-01
+CUST0004,Vivaan Mishra,Chennai,Tamil Nadu,Wholesale,vivaan.mishra4@example.com,9550455977,2020-06-21
+CUST0005,Deepak Pandey,Hyderabad,Telangana,Retail,deepak.pandey5@example.com,9914763202,2019-10-16
+CUST0006,Manoj Iyer,Hyderabad,Telangana,Corporate,manoj.iyer6@example.com,9331191390,2021-10-10
+CUST0007,Krishna Gupta,Lucknow,Uttar Pradesh,Retail,krishna.gupta7@example.com,9485451171,2021-11-09
+CUST0008,Nikita Joshi,Pune,Maharashtra,SME,nikita.joshi8@example.com,9675770529,2019-05-27
+CUST0009,Rajesh Gupta,Patna,Bihar,Government,rajesh.gupta9@example.com,9990566476,2022-01-21
+CUST0010,Meera Reddy,Nagpur,Maharashtra,Retail,meera.reddy10@example.com,9810026086,2020-07-22
+CUST0011,Riya Gupta,Coimbatore,Tamil Nadu,Retail,riya.gupta11@example.com,9508157429,2021-02-12
+CUST0012,Ravi Rao,Mysuru,Karnataka,Government,ravi.rao12@example.com,9481469012,2020-05-08
+CUST0013,Navya Gupta,Kochi,Kerala,Corporate,navya.gupta13@example.com,9673528321,2020-09-29
+CUST0014,Ananya Kapoor,Lucknow,Uttar Pradesh,Government,ananya.kapoor14@example.com,9787194506,2024-03-31
+CUST0015,Kiara Iyer,Pune,Maharashtra,Corporate,kiara.iyer15@example.com,9982403818,2018-05-12
+CUST0016,Rohan Chopra,Hyderabad,Telangana,Retail,rohan.chopra16@example.com,9326541099,2024-05-12
+CUST0017,Rohan Reddy,Bhopal,Madhya Pradesh,SME,rohan.reddy17@example.com,9790256940,2023-02-23
+CUST0018,Atharv Joshi,Bengaluru,Karnataka,Corporate,atharv.joshi18@example.com,9899925830,2024-04-18
+CUST0019,Sunita Joshi,Chandigarh,Chandigarh,SME,sunita.joshi19@example.com,9726563708,2022-06-24
+CUST0020,Suresh Mehta,Bengaluru,Karnataka,Wholesale,suresh.mehta20@example.com,9629908599,2019-01-08
+CUST0021,Vihaan Singh,Bengaluru,Karnataka,Corporate,vihaan.singh21@example.com,9950488739,2022-09-26
+CUST0022,Nikita Gupta,Lucknow,Uttar Pradesh,SME,nikita.gupta22@example.com,9739830322,2023-04-02
+CUST0023,Kavita Joshi,Patna,Bihar,Retail,kavita.joshi23@example.com,9830448745,2019-04-15
+CUST0024,Sunita Joshi,Surat,Gujarat,Retail,sunita.joshi24@example.com,9415143362,2022-11-16
+CUST0025,Ananya Kapoor,Mumbai,Maharashtra,Government,ananya.kapoor25@example.com,9637500247,2020-01-02
+CUST0026,Neha Singh,Ahmedabad,Gujarat,Wholesale,neha.singh26@example.com,9753876785,2020-03-25
+CUST0027,Atharv Rao,Mysuru,Karnataka,Wholesale,atharv.rao27@example.com,9936043811,2023-12-13
+CUST0028,Aarav Choudhary,Surat,Gujarat,SME,aarav.choudhary28@example.com,9120912992,2019-04-04
+CUST0029,Suresh Nair,Coimbatore,Tamil Nadu,Retail,suresh.nair29@example.com,9358633898,2024-05-12
+CUST0030,Reyansh Gupta,Bhopal,Madhya Pradesh,Retail,reyansh.gupta30@example.com,9916690353,2023-12-22
+CUST0031,Shaurya Kumar,Bhopal,Madhya Pradesh,Wholesale,shaurya.kumar31@example.com,9277303722,2020-12-21
+CUST0032,Kavita Choudhary,Kanpur,Uttar Pradesh,Corporate,kavita.choudhary32@example.com,9679064766,2020-04-03
+CUST0033,Siya Chopra,Jaipur,Rajasthan,SME,siya.chopra33@example.com,9655742829,2023-01-24
+CUST0034,Ishaan Mehta,Coimbatore,Tamil Nadu,Retail,ishaan.mehta34@example.com,9463016614,2018-03-28
+CUST0035,Shreya Mishra,Coimbatore,Tamil Nadu,Wholesale,shreya.mishra35@example.com,9336456621,2018-01-30
+CUST0036,Arjun Verma,Coimbatore,Tamil Nadu,Retail,arjun.verma36@example.com,9133729406,2021-09-15
+CUST0037,Arjun Agarwal,Coimbatore,Tamil Nadu,Government,arjun.agarwal37@example.com,9818309417,2023-06-12
+CUST0038,Aadhya Mishra,Bengaluru,Karnataka,Wholesale,aadhya.mishra38@example.com,9718702544,2023-04-21
+CUST0039,Myra Bansal,Kanpur,Uttar Pradesh,Corporate,myra.bansal39@example.com,9201281557,2019-02-02
+CUST0040,Manoj Rao,Kanpur,Uttar Pradesh,SME,manoj.rao40@example.com,9601463916,2018-08-10
+CUST0041,Krishna Verma,Lucknow,Uttar Pradesh,Government,krishna.verma41@example.com,9959629660,2019-03-24
+CUST0042,Myra Reddy,Chennai,Tamil Nadu,Wholesale,myra.reddy42@example.com,9581695135,2019-07-29
+CUST0043,Manoj Patel,Hyderabad,Telangana,SME,manoj.patel43@example.com,9368227631,2018-11-05
+CUST0044,Deepak Mishra,Delhi,Delhi,Retail,deepak.mishra44@example.com,9800235246,2024-01-24
+CUST0045,Aarav Gupta,Coimbatore,Tamil Nadu,Corporate,aarav.gupta45@example.com,9536383774,2023-06-13
+CUST0046,Priya Reddy,Lucknow,Uttar Pradesh,Retail,priya.reddy46@example.com,9276777762,2022-04-02
+CUST0047,Aarav Chopra,Hyderabad,Telangana,SME,aarav.chopra47@example.com,9406284028,2022-09-29
+CUST0048,Anjali Bansal,Bengaluru,Karnataka,Corporate,anjali.bansal48@example.com,9418587604,2020-06-10
+CUST0049,Vihaan Pandey,Patna,Bihar,Retail,vihaan.pandey49@example.com,9903132646,2021-07-08
+CUST0050,Vihaan Verma,Chandigarh,Chandigarh,SME,vihaan.verma50@example.com,9639931481,2023-12-16
+CUST0051,Ananya Verma,Indore,Madhya Pradesh,Retail,ananya.verma51@example.com,9299528037,2018-10-08
+CUST0052,Nikita Gupta,Coimbatore,Tamil Nadu,SME,nikita.gupta52@example.com,9228727266,2024-05-22
+CUST0053,Myra Pandey,Kochi,Kerala,Retail,myra.pandey53@example.com,9765055833,2018-12-02
+CUST0054,Sanjay Pandey,Chandigarh,Chandigarh,Wholesale,sanjay.pandey54@example.com,9439699535,2020-12-04
+CUST0055,Aadhya Iyer,Coimbatore,Tamil Nadu,Government,aadhya.iyer55@example.com,9524971817,2019-06-21
+CUST0056,Siya Kapoor,Surat,Gujarat,Retail,siya.kapoor56@example.com,9110002396,2023-02-21
+CUST0057,Pallavi Pandey,Delhi,Delhi,Retail,pallavi.pandey57@example.com,9677280546,2020-05-23
+CUST0058,Neha Joshi,Bengaluru,Karnataka,Government,neha.joshi58@example.com,9173864104,2020-09-27
+CUST0059,Suresh Nair,Mysuru,Karnataka,SME,suresh.nair59@example.com,9995226828,2024-02-04
+CUST0060,Siya Choudhary,Indore,Madhya Pradesh,Retail,siya.choudhary60@example.com,9817112652,2024-03-21
+CUST0061,Siya Singh,Bengaluru,Karnataka,Government,siya.singh61@example.com,9223940587,2019-03-15
+CUST0062,Anjali Kumar,Hyderabad,Telangana,Government,anjali.kumar62@example.com,9749431082,2020-05-12
+CUST0063,Karan Reddy,Hyderabad,Telangana,Wholesale,karan.reddy63@example.com,9624557080,2020-10-25
+CUST0064,Vihaan Gupta,Kanpur,Uttar Pradesh,Government,vihaan.gupta64@example.com,9147337803,2018-01-15
+CUST0065,Karan Kumar,Hyderabad,Telangana,Corporate,karan.kumar65@example.com,9895890631,2022-12-15
+CUST0066,Anjali Malhotra,Patna,Bihar,Retail,anjali.malhotra66@example.com,9220123666,2018-11-05
+CUST0067,Atharv Mishra,Pune,Maharashtra,Government,atharv.mishra67@example.com,9725464884,2024-03-13
+CUST0068,Atharv Malhotra,Bengaluru,Karnataka,Retail,atharv.malhotra68@example.com,9430989881,2022-02-02
+CUST0069,Aditya Rao,Chennai,Tamil Nadu,Corporate,aditya.rao69@example.com,9816114302,2019-02-26
+CUST0070,Amit Mishra,Kanpur,Uttar Pradesh,Wholesale,amit.mishra70@example.com,9904745462,2019-09-26
+CUST0071,Myra Patel,Mysuru,Karnataka,SME,myra.patel71@example.com,9126614158,2020-01-05
+CUST0072,Karan Malhotra,Coimbatore,Tamil Nadu,Government,karan.malhotra72@example.com,9270937380,2019-03-19
+CUST0073,Rajesh Verma,Bhopal,Madhya Pradesh,Corporate,rajesh.verma73@example.com,9314289692,2023-03-01
+CUST0074,Amit Nair,Coimbatore,Tamil Nadu,Corporate,amit.nair74@example.com,9125409494,2020-03-02
+CUST0075,Vikram Iyer,Hyderabad,Telangana,Retail,vikram.iyer75@example.com,9930353157,2021-02-17
+CUST0076,Amit Agarwal,Lucknow,Uttar Pradesh,Wholesale,amit.agarwal76@example.com,9455569462,2018-04-24
+CUST0077,Ishaan Joshi,Mysuru,Karnataka,Wholesale,ishaan.joshi77@example.com,9385042337,2018-06-06
+CUST0078,Krishna Choudhary,Kanpur,Uttar Pradesh,Government,krishna.choudhary78@example.com,9882269302,2021-07-08
+CUST0079,Manoj Choudhary,Indore,Madhya Pradesh,Retail,manoj.choudhary79@example.com,9513600440,2024-06-19
+CUST0080,Saanvi Joshi,Pune,Maharashtra,SME,saanvi.joshi80@example.com,9101815992,2023-10-31
+CUST0081,Sunita Reddy,Jaipur,Rajasthan,SME,sunita.reddy81@example.com,9175133802,2021-09-14
+CUST0082,Pallavi Iyer,Delhi,Delhi,Government,pallavi.iyer82@example.com,9644518647,2021-06-20
+CUST0083,Sanjay Iyer,Lucknow,Uttar Pradesh,Government,sanjay.iyer83@example.com,9695295870,2019-06-06
+CUST0084,Saanvi Malhotra,Lucknow,Uttar Pradesh,Corporate,saanvi.malhotra84@example.com,9760904107,2024-05-20
+CUST0085,Siya Chopra,Patna,Bihar,Retail,siya.chopra85@example.com,9426283245,2021-03-21
+CUST0086,Aadhya Malhotra,Chandigarh,Chandigarh,Wholesale,aadhya.malhotra86@example.com,9802984810,2021-08-12
+CUST0087,Ravi Kapoor,Kolkata,West Bengal,Corporate,ravi.kapoor87@example.com,9648868899,2023-04-23
+CUST0088,Ananya Gupta,Ahmedabad,Gujarat,Wholesale,ananya.gupta88@example.com,9812807629,2021-10-04
+CUST0089,Reyansh Mehta,Ahmedabad,Gujarat,Corporate,reyansh.mehta89@example.com,9966040317,2020-03-26
+CUST0090,Atharv Sharma,Pune,Maharashtra,Corporate,atharv.sharma90@example.com,9610173760,2018-10-26
